@@ -2,7 +2,7 @@ module github.com/paketo-buildpacks/builder-jammy-buildpackless-tiny
 
 go 1.27.5
 
-require github.com/onsi/gomega v1.46.0
+require github.com/onsi/gomega v1.47.0
 
 require (
 	github.com/google/go-cmp v0.7.0 // indirect
